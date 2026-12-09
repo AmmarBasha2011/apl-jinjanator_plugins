@@ -1,20 +1,20 @@
 {
-  "name": "jinjanator_plugins",
-  "package": "jinjanator-plugins",
-  "version": "1.0.0",
-  "title": "مكتبة jinjanator_plugins — مكتبة jinjanator_plugins للغة APL للغة APL",
-  "description": "مكتبة jinjanator_plugins للغة APL. كلمات عربية للغة APL تلف حزمة jinjanator_plugins.",
-  "entry": "jinjanator_plugins_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jinjanator-plugins"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jinjanator_plugins"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jinjanator_plugins"
+ "name": "jinjanator_plugins",
+ "package": "jinjanator-plugins",
+ "version": "1.0.0",
+ "title": "مكتبة jinjanator_plugins للغة APL",
+ "description": "مكتبة jinjanator_plugins للغة APL. كلمات عربية للغة APL تلف حزمة jinjanator_plugins.",
+ "entry": "jinjanator_plugins_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jinjanator-plugins"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jinjanator_plugins"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jinjanator_plugins"
 }
